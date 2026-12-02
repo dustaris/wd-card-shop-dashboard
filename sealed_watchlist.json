@@ -162,7 +162,7 @@
           "qty": 0
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "addedAt": "2026-05-08"
     },
     {
@@ -171,15 +171,10 @@
       "name": "151 Booster Bundle",
       "setName": "SV: Scarlet & Violet 151",
       "image": "https://product-images.tcgplayer.com/fit-in/200x200/502000.jpg",
-      "marketPrice": 164.39,
+      "marketPrice": 164.66,
       "purchasePrice": null,
       "qty": 1,
       "priceHistory": [
-        {
-          "date": "2026-09-03",
-          "price": 177.37,
-          "qty": 33
-        },
         {
           "date": "2026-09-06",
           "price": 177.19,
@@ -278,7 +273,7 @@
         {
           "date": "2026-11-02",
           "price": 166.4,
-          "qty": 15
+          "qty": 14
         },
         {
           "date": "2026-11-05",
@@ -322,13 +317,18 @@
         },
         {
           "date": "2026-11-29",
-          "price": 164.39,
-          "qty": 54
+          "price": 164.66,
+          "qty": 60
+        },
+        {
+          "date": "2026-12-02",
+          "price": 164.66,
+          "qty": 0
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "addedAt": "2026-05-08"
     }
   ],
-  "ts": 1796134156395
+  "ts": 1796220564495
 }
