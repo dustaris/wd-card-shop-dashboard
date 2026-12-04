@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "December 03, 2026 at 10:51 PM",
+  "updated": "December 03, 2026 at 10:54 PM",
   "months": [
     {
       "month_num": 1,
@@ -128,7 +128,7 @@
       "month_name": "December",
       "shopify_gross": 2170.41,
       "shopify_fees": 75.96,
-      "tcg_gross": 164.06,
+      "tcg_gross": 164.1,
       "tcg_fees": 23.61,
       "tcg_refunds": 4.97,
       "ebay_gross": 77.95,
