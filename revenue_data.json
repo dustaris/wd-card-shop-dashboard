@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "December 08, 2026 at 07:48 PM",
+  "updated": "December 08, 2026 at 07:51 PM",
   "months": [
     {
       "month_num": 1,
@@ -74,8 +74,8 @@
       "shopify_gross": 37.71,
       "shopify_fees": 1.32,
       "tcg_gross": 34157.33,
-      "tcg_fees": 4916.42,
-      "tcg_refunds": 1065.6,
+      "tcg_fees": 4916.53,
+      "tcg_refunds": 1065.58,
       "ebay_gross": 404.83,
       "ebay_fees": 85.12
     },
@@ -85,8 +85,8 @@
       "shopify_gross": 0,
       "shopify_fees": 0,
       "tcg_gross": 8146.54,
-      "tcg_fees": 1172.57,
-      "tcg_refunds": 254.15,
+      "tcg_fees": 1172.6,
+      "tcg_refunds": 254.14,
       "ebay_gross": 344.85,
       "ebay_fees": 79.44
     },
@@ -96,8 +96,8 @@
       "shopify_gross": 0,
       "shopify_fees": 0,
       "tcg_gross": 19513.34,
-      "tcg_fees": 2808.64,
-      "tcg_refunds": 608.75,
+      "tcg_fees": 2808.71,
+      "tcg_refunds": 608.74,
       "ebay_gross": 170.03,
       "ebay_fees": 37.95
     },
@@ -107,7 +107,7 @@
       "shopify_gross": 341.61,
       "shopify_fees": 11.96,
       "tcg_gross": 11028.52,
-      "tcg_fees": 1587.38,
+      "tcg_fees": 1587.42,
       "tcg_refunds": 344.05,
       "ebay_gross": 66.68,
       "ebay_fees": 15.45
@@ -118,8 +118,8 @@
       "shopify_gross": 18613.71,
       "shopify_fees": 651.48,
       "tcg_gross": 8650.8,
-      "tcg_fees": 1245.15,
-      "tcg_refunds": 269.88,
+      "tcg_fees": 1245.18,
+      "tcg_refunds": 269.87,
       "ebay_gross": 52.43,
       "ebay_fees": 12.02
     },
@@ -128,9 +128,9 @@
       "month_name": "December",
       "shopify_gross": 6130.06,
       "shopify_fees": 214.55,
-      "tcg_gross": 989.93,
-      "tcg_fees": 142.49,
-      "tcg_refunds": 30.88,
+      "tcg_gross": 990.17,
+      "tcg_fees": 142.52,
+      "tcg_refunds": 30.89,
       "ebay_gross": 156.44,
       "ebay_fees": 33.75
     }
