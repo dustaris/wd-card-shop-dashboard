@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T05:34",
+ "updated": "2026-12-11T05:34",
  "weeks": 6,
  "sets": {
   "603428": {
    "weeks": 52,
-   "market": 112.01,
+   "market": 108.53,
    "since": "2025-12-15",
-   "change6": -0.0169,
+   "change6": -0.0474,
    "swing6": 0.1653
   },
   "614707": {
@@ -25,24 +25,24 @@
   },
   "629197": {
    "weeks": 52,
-   "market": 150.61,
+   "market": 150.56,
    "since": "2025-12-15",
-   "change6": -0.0259,
-   "swing6": 0.0266
+   "change6": -0.0262,
+   "swing6": 0.0269
   },
   "637384": {
    "weeks": 52,
-   "market": 138.61,
+   "market": 138.17,
    "since": "2025-12-15",
-   "change6": 0.0947,
+   "change6": 0.0912,
    "swing6": 0.1091
   },
   "637386": {
    "weeks": 52,
-   "market": 116.41,
+   "market": 117.76,
    "since": "2025-12-15",
-   "change6": -0.039,
-   "swing6": 0.0875
+   "change6": -0.0279,
+   "swing6": 0.0853
   },
   "647500": {
    "weeks": 52,
@@ -60,16 +60,16 @@
   },
   "655968": {
    "weeks": 52,
-   "market": 114.65,
+   "market": 110.55,
    "since": "2025-12-15",
-   "change6": 0.1149,
+   "change6": 0.0751,
    "swing6": 0.2319
   },
   "666254": {
    "weeks": 52,
-   "market": 81.41,
+   "market": 79.45,
    "since": "2025-12-15",
-   "change6": -0.0297,
+   "change6": -0.053,
    "swing6": 0.0981
   },
   "674449": {
@@ -81,31 +81,36 @@
   },
   "683774": {
    "weeks": 40,
-   "market": 75.88,
+   "market": 77.34,
    "since": "2026-03-09",
-   "change6": -0.0069,
+   "change6": 0.0122,
    "swing6": 0.0895
   },
   "695112": {
    "weeks": 30,
-   "market": 74.36,
+   "market": 74.62,
    "since": "2026-05-18",
-   "change6": -0.0395,
+   "change6": -0.0362,
    "swing6": 0.0969
   },
   "709110": {
    "weeks": 20,
-   "market": 73.77,
+   "market": 73.82,
    "since": "2026-07-27",
-   "change6": -0.15,
-   "swing6": 0.1765
+   "change6": -0.1494,
+   "swing6": 0.1757
   },
   "718620": {
    "weeks": 13,
-   "market": 150.58,
+   "market": 148.6,
    "since": "2026-09-14",
-   "change6": -0.1498,
+   "change6": -0.161,
    "swing6": 0.2226
+  },
+  "735156": {
+   "weeks": 3,
+   "market": 72.78,
+   "since": "2026-11-23"
   }
  },
  "by_name": {
@@ -134,7 +139,5 @@
   "terastal": "603428",
   "terastal fest": "603428"
  },
- "errors": {
-  "735156": "504 Server Error: Gateway Time-out for url: https://infinite-api.tcgplayer.com/price/history/735156/detailed?range=annua"
- }
+ "errors": {}
 }
