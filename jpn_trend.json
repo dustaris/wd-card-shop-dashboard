@@ -1,0 +1,145 @@
+{
+ "updated": "2027-01-01T05:35",
+ "weeks": 6,
+ "sets": {
+  "603428": {
+   "weeks": 52,
+   "market": 94.62,
+   "since": "2026-01-05",
+   "change6": -0.0451,
+   "swing6": 0.2765
+  },
+  "614707": {
+   "weeks": 52,
+   "market": 84.39,
+   "since": "2026-01-05",
+   "change6": -0.0455,
+   "swing6": 0.0476
+  },
+  "623310": {
+   "weeks": 52,
+   "market": 117.36,
+   "since": "2026-01-05",
+   "change6": -0.0398,
+   "swing6": 0.0415
+  },
+  "629197": {
+   "weeks": 52,
+   "market": 150.56,
+   "since": "2026-01-05",
+   "change6": -0.0048,
+   "swing6": 0.0097
+  },
+  "637384": {
+   "weeks": 52,
+   "market": 130.61,
+   "since": "2026-01-05",
+   "change6": -0.07,
+   "swing6": 0.0753
+  },
+  "637386": {
+   "weeks": 52,
+   "market": 123.3,
+   "since": "2026-01-05",
+   "change6": -0.0064,
+   "swing6": 0.1069
+  },
+  "647500": {
+   "weeks": 52,
+   "market": 69.65,
+   "since": "2026-01-05",
+   "change6": 0.0066,
+   "swing6": 0.0913
+  },
+  "647501": {
+   "weeks": 52,
+   "market": 72.06,
+   "since": "2026-01-05",
+   "change6": -0.0468,
+   "swing6": 0.0775
+  },
+  "655968": {
+   "weeks": 52,
+   "market": 83.0,
+   "since": "2026-01-05",
+   "change6": -0.3448,
+   "swing6": 0.5263
+  },
+  "666254": {
+   "weeks": 52,
+   "market": 71.42,
+   "since": "2026-01-05",
+   "change6": -0.1733,
+   "swing6": 0.2701
+  },
+  "674449": {
+   "weeks": 50,
+   "market": 75.96,
+   "since": "2026-01-19",
+   "change6": 0.0192,
+   "swing6": 0.0192
+  },
+  "683774": {
+   "weeks": 43,
+   "market": 75.38,
+   "since": "2026-03-09",
+   "change6": 0.0111,
+   "swing6": 0.0672
+  },
+  "695112": {
+   "weeks": 33,
+   "market": 66.68,
+   "since": "2026-05-18",
+   "change6": -0.0553,
+   "swing6": 0.1108
+  },
+  "709110": {
+   "weeks": 23,
+   "market": 63.5,
+   "since": "2026-07-27",
+   "change6": -0.1679,
+   "swing6": 0.2591
+  },
+  "718620": {
+   "weeks": 16,
+   "market": 117.41,
+   "since": "2026-09-14",
+   "change6": -0.1895,
+   "swing6": 0.3237
+  },
+  "735156": {
+   "weeks": 6,
+   "market": 65.08,
+   "since": "2026-11-23",
+   "change6": -0.1931,
+   "swing6": 0.2392
+  }
+ },
+ "by_name": {
+  "aura seeker": "735156",
+  "pokemon 30th celebration": "718620",
+  "30th celebration": "718620",
+  "storm emeralda": "709110",
+  "abyss eye": "695112",
+  "ninja spinner": "683774",
+  "munikis zero": "674449",
+  "nihil zero": "674449",
+  "dream": "666254",
+  "mega dream": "666254",
+  "inferno x": "655968",
+  "mega brave": "647500",
+  "mega symphonia": "647501",
+  "black bolt": "637384",
+  "whie flare": "637386",
+  "white flare": "637386",
+  "glory rocket": "629197",
+  "glory of team rocket": "629197",
+  "heat wave": "623310",
+  "heat wave arena": "623310",
+  "battle partner": "614707",
+  "battle partners": "614707",
+  "terastal": "603428",
+  "terastal fest": "603428"
+ },
+ "errors": {}
+}
